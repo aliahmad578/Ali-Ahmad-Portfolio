@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Ahmad | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo">Ali<span>.</span></a>
+    <nav>
+      <a href="#skills">Skills</a>
+      <a href="#qualifications">Qualifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="badge">Available for Opportunities</span>
+        <h1>Hi, I'm <span>Ali Ahmad</span></h1>
+        <p class="lead">
+          Composed under pressure and focused on clear, dependable communication,
+          backed by an FSc Pre-Medical and Matriculation foundation.
+        </p>
+        <div class="actions">
+          <a href="#qualifications" class="btn primary">View Qualifications</a>
+          <a href="#contact" class="btn ghost">Get in Touch</a>
+        </div>
+        <div class="highlights">
+          <div>
+            <strong>FSc Pre-Medical</strong>
+            <span>Punjab Group of College</span>
+          </div>
+          <div>
+            <strong>Matriculation</strong>
+            <span>Worker Welfare Higher School</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo-ring">
+          <img
+            id="profile-img"
+            src="profile.jpg"
+            alt="Portrait of Ali Ahmad"
+          >
+          <div id="photo-fallback" class="photo-fallback" hidden>AA</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">Core Strengths</p>
+      <h2>Skills</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>Pressure Handling During Stressful Situations</h3>
+          <p>
+            Keeps a steady head, prioritizes urgent tasks, and stays reliable
+            when deadlines are tight or situations turn stressful.
+          </p>
+          <div class="meter"><span style="--level: 92%"></span></div>
+        </article>
+
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>Good Communication</h3>
+          <p>
+            Shares information clearly, listens carefully, and builds smooth
+            working relationships with teams, mentors, and visitors.
+          </p>
+          <div class="meter"><span style="--level: 90%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="qualifications" class="section reveal">
+      <p class="eyebrow">Academic Background</p>
+      <h2>Qualifications</h2>
+      <div class="timeline">
+        <article class="card timeline-item">
+          <span class="dot"></span>
+          <span class="date">2025 – 2026</span>
+          <h3>FSc Pre-Medical</h3>
+          <p class="place">Punjab Group of College, City</p>
+          <p>Higher Secondary School Certificate covering Biology, Chemistry, and Physics.</p>
+        </article>
+
+        <article class="card timeline-item">
+          <span class="dot"></span>
+          <span class="date">2023 – 2024</span>
+          <h3>Matriculation</h3>
+          <p class="place">Worker Welfare School, Lahore</p>
+          <p>Secondary School Certificate in the Science Group.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <p class="eyebrow">Reach Out</p>
+      <h2>Contact</h2>
+      <form id="contact-form" class="card form-card">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea rows="4" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ali Ahmad. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
